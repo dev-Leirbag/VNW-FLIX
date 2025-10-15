@@ -1,5 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Poppins:wght@400;600;700&display=swap');
-
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Poppins:wght@400;600;700&display=swap");
 * {
   margin: 0;
   padding: 0;
@@ -18,7 +18,8 @@ body {
 
 header {
   background-color: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+          backdrop-filter: blur(20px);
   border: 2px solid rgba(255, 255, 255, 0.2);
   padding: 10px;
   border-radius: 10px;
@@ -53,7 +54,8 @@ div {
   width: 450px;
   height: 80vh;
   background-color: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
   border: 2px solid rgba(255, 255, 255, 0.2);
   padding: 40px;
   border-radius: 10px;
@@ -76,7 +78,7 @@ button {
   border: none;
   outline: none;
   border-radius: 40px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 1);
+  box-shadow: 0 0 10px rgb(0, 0, 0);
   cursor: pointer;
   font-size: 20px;
   font-weight: 600;
@@ -108,7 +110,6 @@ button {
 }
 
 /* Estilização segunda-linha */
-
 .segunda-linha {
   padding: 2rem;
   display: flex;
@@ -141,3 +142,22 @@ button {
   color: #0c1a25;
   transition: 0.2s;
 }
+
+@media (min-width: 201px) and (max-width: 950px) {
+  .primeira-linha {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .segunda-linha {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+}/*# sourceMappingURL=style.css.map */
